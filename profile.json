@@ -1,0 +1,1890 @@
+{
+	"uwp": [
+		{
+			"name": "Microsoft.BingNews",
+			"description": "Widget notizie Bing integrato nella taskbar. Raccoglie dati di utilizzo e navigazione. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.BingNews' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.BingNews' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.BingWeather",
+			"description": "Widget meteo Bing integrato nella taskbar. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.BingWeather' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.BingWeather' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.BingFinance",
+			"description": "Widget finanza Bing. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.BingFinance' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.BingFinance' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.BingSports",
+			"description": "Widget sport Bing. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.BingSports' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.BingSports' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.BingSearch",
+			"description": "Ricerca web Bing integrata nel sistema. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.BingSearch' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.BingSearch' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.GetHelp",
+			"description": "App Guida di Windows. Inutile per utenti esperti. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.GetHelp' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.GetHelp' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.Getstarted",
+			"description": "App Suggerimenti di Windows mostrata al primo avvio. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.Getstarted' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.Getstarted' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.MicrosoftSolitaireCollection",
+			"description": "Raccolta giochi Solitario Microsoft con pubblicità integrate. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.MicrosoftSolitaireCollection' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.MicrosoftSolitaireCollection' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.MicrosoftMahjong",
+			"description": "Gioco Mahjong preinstallato con pubblicità. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.MicrosoftMahjong' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.MicrosoftMahjong' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.MicrosoftSudoku",
+			"description": "Gioco Sudoku preinstallato con pubblicità. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.MicrosoftSudoku' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.MicrosoftSudoku' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.ZuneMusic",
+			"description": "Groove Music, player musicale Microsoft dismesso. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.ZuneMusic' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.ZuneMusic' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.ZuneVideo",
+			"description": "Film e TV, player video Microsoft. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.ZuneVideo' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.ZuneVideo' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.People",
+			"description": "App Persone, rubrica integrata con sincronizzazione account Microsoft. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.People' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.People' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.Messaging",
+			"description": "App Messaggi di Windows. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.Messaging' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.Messaging' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.Print3D",
+			"description": "App Stampa 3D, inutile su PC senza stampante 3D. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.Print3D' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.Print3D' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.3DBuilder",
+			"description": "Editor 3D Builder di Microsoft. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.3DBuilder' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.3DBuilder' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.MixedReality.Portal",
+			"description": "Portale Mixed Reality per visori VR Microsoft. Inutile senza hardware dedicato. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.MixedReality.Portal' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.MixedReality.Portal' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.SkypeApp",
+			"description": "Skype preinstallato da Microsoft. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.SkypeApp' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.SkypeApp' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.YourPhone",
+			"description": "Collegamento al telefono Android, sincronizzazione notifiche e SMS. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.YourPhone' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.YourPhone' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.Todos",
+			"description": "Microsoft To Do, app lista attività con sincronizzazione cloud Microsoft. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.Todos' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.Todos' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.PowerAutomateDesktop",
+			"description": "Power Automate Desktop, tool automazione Microsoft. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.PowerAutomateDesktop' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.PowerAutomateDesktop' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.Teams",
+			"description": "Microsoft Teams versione consumer preinstallata. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.Teams' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.Teams' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.Cortana",
+			"description": "Assistente vocale Cortana di Microsoft. Raccoglie dati vocali e di utilizzo. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.Cortana' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.Cortana' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.549981C3F5F10",
+			"description": "Cortana, package ID alternativo usato su Windows 10. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.549981C3F5F10' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.549981C3F5F10' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.WindowsFeedbackHub",
+			"description": "Hub feedback Microsoft, raccoglie segnalazioni e dati di utilizzo da inviare a Microsoft. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.WindowsFeedbackHub' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.WindowsFeedbackHub' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.WindowsMaps",
+			"description": "Mappe offline Windows con integrazione Bing Maps. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.WindowsMaps' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.WindowsMaps' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.XboxApp",
+			"description": "App Xbox principale per PC, richiede account Xbox Live. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.XboxApp' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.XboxApp' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.XboxGameOverlay",
+			"description": "Overlay Xbox visualizzato durante i giochi. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.XboxGameOverlay' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.XboxGameOverlay' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.XboxGamingOverlay",
+			"description": "Xbox Game Bar, overlay con widget FPS e registrazione. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.XboxGamingOverlay' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.XboxGamingOverlay' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.XboxIdentityProvider",
+			"description": "Provider identità Xbox Live, gestisce login Xbox. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.XboxIdentityProvider' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.XboxIdentityProvider' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.XboxSpeechToTextOverlay",
+			"description": "Overlay riconoscimento vocale Xbox. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.XboxSpeechToTextOverlay' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.XboxSpeechToTextOverlay' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.GamingApp",
+			"description": "Xbox Gaming App su Windows 11, sostituto della vecchia app Xbox. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.GamingApp' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.GamingApp' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.OneDriveSync",
+			"description": "Sincronizzazione OneDrive integrata. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.OneDriveSync' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.OneDriveSync' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.Office.OneNote",
+			"description": "OneNote preinstallato versione Store. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.Office.OneNote' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.Office.OneNote' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.Clipchamp",
+			"description": "Editor video Clipchamp acquisito da Microsoft, raccoglie dati di utilizzo. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.Clipchamp' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.Clipchamp' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "MicrosoftCorporationII.MicrosoftFamily",
+			"description": "Microsoft Family Safety, controllo parentale con sincronizzazione cloud. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'MicrosoftCorporationII.MicrosoftFamily' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'MicrosoftCorporationII.MicrosoftFamily' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.WindowsCommunicationsApps",
+			"description": "App Mail e Calendario preinstallate di Windows. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.WindowsCommunicationsApps' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.WindowsCommunicationsApps' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Microsoft.OutlookForWindows",
+			"description": "Nuova app Outlook preinstallata su Windows 11, sostituisce Mail e Calendario. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Microsoft.OutlookForWindows' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Microsoft.OutlookForWindows' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "SpotifyAB.SpotifyMusic",
+			"description": "Spotify preinstallato da OEM o Microsoft Store. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'SpotifyAB.SpotifyMusic' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'SpotifyAB.SpotifyMusic' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Disney.37853D22215E2",
+			"description": "Disney+ preinstallato. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Disney.37853D22215E2' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Disney.37853D22215E2' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "king.com.CandyCrushSaga",
+			"description": "Candy Crush Saga, gioco installato automaticamente da Microsoft. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'king.com.CandyCrushSaga' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'king.com.CandyCrushSaga' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "king.com.CandyCrushFriends",
+			"description": "Candy Crush Friends Saga, gioco installato automaticamente da Microsoft. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'king.com.CandyCrushFriends' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'king.com.CandyCrushFriends' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "king.com.BubbleWitch3Saga",
+			"description": "Bubble Witch 3 Saga, gioco installato automaticamente da Microsoft. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'king.com.BubbleWitch3Saga' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'king.com.BubbleWitch3Saga' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "Facebook.Facebook",
+			"description": "App Facebook preinstallata. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'Facebook.Facebook' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'Facebook.Facebook' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "TikTok.TikTok",
+			"description": "TikTok preinstallato. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'TikTok.TikTok' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'TikTok.TikTok' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		},
+		{
+			"name": "BytedancePte.TikTok",
+			"description": "TikTok package ID alternativo Bytedance. Non ripristinabile automaticamente, richiede reinstallazione manuale dal Microsoft Store.",
+			"command": [
+				"Get-AppxPackage -AllUsers -Name 'BytedancePte.TikTok' | Remove-AppxPackage",
+				"Get-AppxProvisionedPackage -Online | Where-Object DisplayName -like 'BytedancePte.TikTok' | Remove-AppxProvisionedPackage -Online"
+			],
+			"restore_command": [],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": false,
+			"exec": true
+		}
+	],
+	"services": [
+		{
+			"name": "DiagTrack",
+			"description": "Connected User Experiences and Telemetry. Raccoglie e invia dati diagnostici e di utilizzo a Microsoft in background.",
+			"command": [
+				"Stop-Service -Name 'DiagTrack' -Force",
+				"Set-Service -Name 'DiagTrack' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'DiagTrack' -StartupType Automatic",
+				"Start-Service -Name 'DiagTrack'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "dmwappushservice",
+			"description": "WAP Push Message Routing Service. Usato internamente dalla telemetria di Windows per il routing dei dati diagnostici.",
+			"command": [
+				"Stop-Service -Name 'dmwappushservice' -Force",
+				"Set-Service -Name 'dmwappushservice' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'dmwappushservice' -StartupType Manual",
+				"Start-Service -Name 'dmwappushservice'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "SysMain",
+			"description": "Superfetch. Precarica in RAM le app usate di frequente. Inutile e controproducente su SSD, aumenta l'usura del disco e occupa RAM.",
+			"command": [
+				"Stop-Service -Name 'SysMain' -Force",
+				"Set-Service -Name 'SysMain' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'SysMain' -StartupType Automatic",
+				"Start-Service -Name 'SysMain'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "WSearch",
+			"description": "Windows Search Indexing. Indicizza file e contenuti in background per velocizzare la ricerca. Disabilita se non usi la ricerca integrata di Windows.",
+			"command": [
+				"Stop-Service -Name 'WSearch' -Force",
+				"Set-Service -Name 'WSearch' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'WSearch' -StartupType Automatic",
+				"Start-Service -Name 'WSearch'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "Fax",
+			"description": "Servizio fax di Windows. Completamente inutile su qualsiasi PC moderno.",
+			"command": [
+				"Stop-Service -Name 'Fax' -Force",
+				"Set-Service -Name 'Fax' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'Fax' -StartupType Manual"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "MapsBroker",
+			"description": "Downloaded Maps Manager. Gestisce il download e l'aggiornamento delle mappe offline di Windows.",
+			"command": [
+				"Stop-Service -Name 'MapsBroker' -Force",
+				"Set-Service -Name 'MapsBroker' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'MapsBroker' -StartupType Automatic",
+				"Start-Service -Name 'MapsBroker'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "RetailDemo",
+			"description": "Retail Demo Service. Modalità demo per negozi e punti vendita. Completamente inutile su PC privati.",
+			"command": [
+				"Stop-Service -Name 'RetailDemo' -Force",
+				"Set-Service -Name 'RetailDemo' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'RetailDemo' -StartupType Manual"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "WerSvc",
+			"description": "Windows Error Reporting Service. Raccoglie e invia report di crash e errori a Microsoft.",
+			"command": [
+				"Stop-Service -Name 'WerSvc' -Force",
+				"Set-Service -Name 'WerSvc' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'WerSvc' -StartupType Manual",
+				"Start-Service -Name 'WerSvc'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "wercplsupport",
+			"description": "Problem Reports and Solutions Control Panel Support. Supporto UI per il pannello di controllo Windows Error Reporting.",
+			"command": [
+				"Stop-Service -Name 'wercplsupport' -Force",
+				"Set-Service -Name 'wercplsupport' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'wercplsupport' -StartupType Manual"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "wisvc",
+			"description": "Windows Insider Service. Inutile se non sei iscritto al programma Windows Insider.",
+			"command": [
+				"Stop-Service -Name 'wisvc' -Force",
+				"Set-Service -Name 'wisvc' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'wisvc' -StartupType Manual"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "XblAuthManager",
+			"description": "Xbox Live Auth Manager. Gestisce l'autenticazione Xbox Live. Inutile se non usi servizi Xbox.",
+			"command": [
+				"Stop-Service -Name 'XblAuthManager' -Force",
+				"Set-Service -Name 'XblAuthManager' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'XblAuthManager' -StartupType Manual",
+				"Start-Service -Name 'XblAuthManager'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "XblGameSave",
+			"description": "Xbox Live Game Save. Sincronizza i salvataggi di gioco con Xbox Live. Inutile se non usi Xbox Live.",
+			"command": [
+				"Stop-Service -Name 'XblGameSave' -Force",
+				"Set-Service -Name 'XblGameSave' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'XblGameSave' -StartupType Manual",
+				"Start-Service -Name 'XblGameSave'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "XboxNetApiSvc",
+			"description": "Xbox Live Networking Service. Fornisce servizi di rete per Xbox Live. Inutile se non usi Xbox Live.",
+			"command": [
+				"Stop-Service -Name 'XboxNetApiSvc' -Force",
+				"Set-Service -Name 'XboxNetApiSvc' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'XboxNetApiSvc' -StartupType Manual",
+				"Start-Service -Name 'XboxNetApiSvc'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "xbgm",
+			"description": "Xbox Game Monitoring. Monitora l'attività dei giochi Xbox. Inutile se non usi Xbox Live.",
+			"command": [
+				"Stop-Service -Name 'xbgm' -Force",
+				"Set-Service -Name 'xbgm' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'xbgm' -StartupType Manual"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "spectrum",
+			"description": "Windows Perception Service. Usato dal portale Mixed Reality di Microsoft. Inutile senza visore VR.",
+			"command": [
+				"Stop-Service -Name 'spectrum' -Force",
+				"Set-Service -Name 'spectrum' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'spectrum' -StartupType Manual",
+				"Start-Service -Name 'spectrum'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "perceptionsimulation",
+			"description": "Windows Perception Simulation Service. Simulazione ambienti Mixed Reality. Inutile senza hardware VR Microsoft.",
+			"command": [
+				"Stop-Service -Name 'perceptionsimulation' -Force",
+				"Set-Service -Name 'perceptionsimulation' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'perceptionsimulation' -StartupType Manual"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "icssvc",
+			"description": "Windows Mobile Hotspot Service. Gestisce la condivisione connessione internet via hotspot mobile. Disabilita se non usi il PC come hotspot.",
+			"command": [
+				"Stop-Service -Name 'icssvc' -Force",
+				"Set-Service -Name 'icssvc' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'icssvc' -StartupType Manual",
+				"Start-Service -Name 'icssvc'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "WMPNetworkSvc",
+			"description": "Windows Media Player Network Sharing Service. Condivisione libreria multimediale in rete locale tramite Windows Media Player.",
+			"command": [
+				"Stop-Service -Name 'WMPNetworkSvc' -Force",
+				"Set-Service -Name 'WMPNetworkSvc' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'WMPNetworkSvc' -StartupType Manual"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "lfsvc",
+			"description": "Geolocation Service. Traccia la posizione geografica del dispositivo. Disabilita per privacy e risparmio risorse.",
+			"command": [
+				"Stop-Service -Name 'lfsvc' -Force",
+				"Set-Service -Name 'lfsvc' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'lfsvc' -StartupType Manual",
+				"Start-Service -Name 'lfsvc'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "PcaSvc",
+			"description": "Program Compatibility Assistant Service. Analizza le app per problemi di compatibilità e invia dati a Microsoft.",
+			"command": [
+				"Stop-Service -Name 'PcaSvc' -Force",
+				"Set-Service -Name 'PcaSvc' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'PcaSvc' -StartupType Automatic",
+				"Start-Service -Name 'PcaSvc'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "RemoteRegistry",
+			"description": "Remote Registry. Permette la modifica del registro di sistema da remoto. Rischio di sicurezza su PC connessi a reti non fidate.",
+			"command": [
+				"Stop-Service -Name 'RemoteRegistry' -Force",
+				"Set-Service -Name 'RemoteRegistry' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'RemoteRegistry' -StartupType Manual",
+				"Start-Service -Name 'RemoteRegistry'"
+			],
+			"risk": "medium",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "TrkWks",
+			"description": "Distributed Link Tracking Client. Traccia i collegamenti a file spostati in rete. Inutile su PC standalone o non in dominio aziendale.",
+			"command": [
+				"Stop-Service -Name 'TrkWks' -Force",
+				"Set-Service -Name 'TrkWks' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'TrkWks' -StartupType Automatic",
+				"Start-Service -Name 'TrkWks'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "stisvc",
+			"description": "Windows Image Acquisition. Gestisce la comunicazione con scanner e fotocamere. Disabilita se non usi scanner o fotocamere collegate via USB.",
+			"command": [
+				"Stop-Service -Name 'stisvc' -Force",
+				"Set-Service -Name 'stisvc' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'stisvc' -StartupType Automatic",
+				"Start-Service -Name 'stisvc'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "AJRouter",
+			"description": "AllJoyn Router Service. Implementa il protocollo IoT AllJoyn per la comunicazione tra dispositivi smart home. Inutile su PC normali.",
+			"command": [
+				"Stop-Service -Name 'AJRouter' -Force",
+				"Set-Service -Name 'AJRouter' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'AJRouter' -StartupType Manual"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "NaturalAuthentication",
+			"description": "Natural Authentication. Autenticazione contestuale basata su segnali ambientali come prossimità e Bluetooth. Inutile se non usi Windows Hello avanzato.",
+			"command": [
+				"Stop-Service -Name 'NaturalAuthentication' -Force",
+				"Set-Service -Name 'NaturalAuthentication' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'NaturalAuthentication' -StartupType Manual",
+				"Start-Service -Name 'NaturalAuthentication'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "OneSyncSvc",
+			"description": "Sync Host. Sincronizza mail, contatti e calendario con account Microsoft e altri provider cloud.",
+			"command": [
+				"Stop-Service -Name 'OneSyncSvc' -Force",
+				"Set-Service -Name 'OneSyncSvc' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'OneSyncSvc' -StartupType Automatic",
+				"Start-Service -Name 'OneSyncSvc'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "CDPSvc",
+			"description": "Connected Devices Platform Service. Collega e sincronizza dispositivi Microsoft tra loro tramite account Microsoft.",
+			"command": [
+				"Stop-Service -Name 'CDPSvc' -Force",
+				"Set-Service -Name 'CDPSvc' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'CDPSvc' -StartupType Automatic",
+				"Start-Service -Name 'CDPSvc'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "CDPUserSvc",
+			"description": "Connected Devices Platform User Service. Variante per-utente del servizio Connected Devices Platform.",
+			"command": [
+				"Stop-Service -Name 'CDPUserSvc' -Force",
+				"Set-Service -Name 'CDPUserSvc' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'CDPUserSvc' -StartupType Automatic",
+				"Start-Service -Name 'CDPUserSvc'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "PhoneSvc",
+			"description": "Phone Service. Gestisce lo stato della telefonia e integrazione con dispositivi mobili.",
+			"command": [
+				"Stop-Service -Name 'PhoneSvc' -Force",
+				"Set-Service -Name 'PhoneSvc' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'PhoneSvc' -StartupType Manual"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "WpcMonSvc",
+			"description": "Parental Controls Monitor. Servizio di monitoraggio per il controllo parentale Microsoft Family.",
+			"command": [
+				"Stop-Service -Name 'WpcMonSvc' -Force",
+				"Set-Service -Name 'WpcMonSvc' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'WpcMonSvc' -StartupType Manual"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "SEMgrSvc",
+			"description": "Payments and NFC/SE Manager. Gestisce i pagamenti NFC e Secure Element. Inutile su PC senza NFC.",
+			"command": [
+				"Stop-Service -Name 'SEMgrSvc' -Force",
+				"Set-Service -Name 'SEMgrSvc' -StartupType Disabled"
+			],
+			"restore_command": [
+				"Set-Service -Name 'SEMgrSvc' -StartupType Manual"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		}
+	],
+	"tasks": [
+		{
+			"name": "\\Microsoft\\Windows\\Application Experience\\Microsoft Compatibility Appraiser",
+			"description": "Raccoglie dati di compatibilità delle app installate e li invia a Microsoft per telemetria.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Application Experience\\' -TaskName 'Microsoft Compatibility Appraiser'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Application Experience\\' -TaskName 'Microsoft Compatibility Appraiser'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\Application Experience\\ProgramDataUpdater",
+			"description": "Aggiorna il database della telemetria delle applicazioni installate.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Application Experience\\' -TaskName 'ProgramDataUpdater'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Application Experience\\' -TaskName 'ProgramDataUpdater'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\Application Experience\\StartupAppTask",
+			"description": "Scansiona le app all'avvio di Windows per verificare la compatibilità e raccogliere dati.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Application Experience\\' -TaskName 'StartupAppTask'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Application Experience\\' -TaskName 'StartupAppTask'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\Autochk\\Proxy",
+			"description": "Proxy per la raccolta e l'invio di dati diagnostici a Microsoft.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Autochk\\' -TaskName 'Proxy'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Autochk\\' -TaskName 'Proxy'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\Consolidator",
+			"description": "Raccoglie e consolida i dati del programma CEIP da inviare a Microsoft.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Customer Experience Improvement Program\\' -TaskName 'Consolidator'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Customer Experience Improvement Program\\' -TaskName 'Consolidator'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\UsbCeip",
+			"description": "Raccoglie dati CEIP sull'utilizzo dei dispositivi USB collegati al PC.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Customer Experience Improvement Program\\' -TaskName 'UsbCeip'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Customer Experience Improvement Program\\' -TaskName 'UsbCeip'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\KernelCeipTask",
+			"description": "Raccoglie dati CEIP direttamente dal kernel di Windows.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Customer Experience Improvement Program\\' -TaskName 'KernelCeipTask'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Customer Experience Improvement Program\\' -TaskName 'KernelCeipTask'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\DiskDiagnostic\\Microsoft-Windows-DiskDiagnosticDataCollector",
+			"description": "Raccoglie dati diagnostici sull'uso del disco rigido e li invia a Microsoft.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\DiskDiagnostic\\' -TaskName 'Microsoft-Windows-DiskDiagnosticDataCollector'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\DiskDiagnostic\\' -TaskName 'Microsoft-Windows-DiskDiagnosticDataCollector'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\Feedback\\Siuf\\DmClient",
+			"description": "Client telemetria per la raccolta di feedback utente da inviare a Microsoft.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Feedback\\Siuf\\' -TaskName 'DmClient'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Feedback\\Siuf\\' -TaskName 'DmClient'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\Feedback\\Siuf\\DmClientOnScenarioDownload",
+			"description": "Scarica scenari di feedback da Microsoft per la raccolta dati contestuale.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Feedback\\Siuf\\' -TaskName 'DmClientOnScenarioDownload'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Feedback\\Siuf\\' -TaskName 'DmClientOnScenarioDownload'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\Windows Error Reporting\\QueueReporting",
+			"description": "Invia la coda di crash report e segnalazioni di errore a Microsoft.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Windows Error Reporting\\' -TaskName 'QueueReporting'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Windows Error Reporting\\' -TaskName 'QueueReporting'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\WindowsUpdate\\Automatic App Update",
+			"description": "Aggiornamento automatico delle app del Microsoft Store in background.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\WindowsUpdate\\' -TaskName 'Automatic App Update'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\WindowsUpdate\\' -TaskName 'Automatic App Update'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\XblGameSave\\XblGameSaveTask",
+			"description": "Sincronizzazione dei salvataggi di gioco con Xbox Live cloud.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\XblGameSave\\' -TaskName 'XblGameSaveTask'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\XblGameSave\\' -TaskName 'XblGameSaveTask'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\Maps\\MapsUpdateTask",
+			"description": "Aggiornamento automatico delle mappe offline di Windows.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Maps\\' -TaskName 'MapsUpdateTask'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Maps\\' -TaskName 'MapsUpdateTask'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\Maps\\MapsToastTask",
+			"description": "Notifiche toast per gli aggiornamenti delle mappe offline di Windows.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Maps\\' -TaskName 'MapsToastTask'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Maps\\' -TaskName 'MapsToastTask'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\Clip\\License Validation",
+			"description": "Validazione periodica della licenza dell'app Clipchamp.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Clip\\' -TaskName 'License Validation'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Clip\\' -TaskName 'License Validation'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\CloudExperienceHost\\CreateObjectTask",
+			"description": "Task per Cloud Experience Host, usato durante il setup iniziale e l'OOBE di Windows.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\CloudExperienceHost\\' -TaskName 'CreateObjectTask'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\CloudExperienceHost\\' -TaskName 'CreateObjectTask'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\Shell\\FamilySafetyMonitor",
+			"description": "Monitor del controllo parentale Microsoft Family Safety.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Shell\\' -TaskName 'FamilySafetyMonitor'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Shell\\' -TaskName 'FamilySafetyMonitor'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\Shell\\FamilySafetyRefreshTask",
+			"description": "Aggiornamento periodico delle impostazioni del controllo parentale Microsoft Family.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Shell\\' -TaskName 'FamilySafetyRefreshTask'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Shell\\' -TaskName 'FamilySafetyRefreshTask'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\Power Efficiency Diagnostics\\AnalyzeSystem",
+			"description": "Analisi dell'efficienza energetica del sistema e invio dati a Microsoft.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Power Efficiency Diagnostics\\' -TaskName 'AnalyzeSystem'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Power Efficiency Diagnostics\\' -TaskName 'AnalyzeSystem'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\Device Information\\Device",
+			"description": "Raccolta informazioni sul dispositivo hardware da inviare a Microsoft.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Device Information\\' -TaskName 'Device'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Device Information\\' -TaskName 'Device'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"name": "\\Microsoft\\Windows\\Device Information\\Device User",
+			"description": "Raccolta informazioni sul dispositivo per utente specifico da inviare a Microsoft.",
+			"command": [
+				"Disable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Device Information\\' -TaskName 'Device User'"
+			],
+			"restore_command": [
+				"Enable-ScheduledTask -TaskPath '\\Microsoft\\Windows\\Device Information\\' -TaskName 'Device User'"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		}
+	],
+	"registry": [
+		{
+			"key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+			"value": "AllowTelemetry",
+			"data": 0,
+			"type": "DWORD",
+			"description": "Imposta il livello di telemetria a 0, disabilitando completamente la raccolta dati diagnostici.",
+			"command": [
+				"New-Item -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection' -Name 'AllowTelemetry' -Value 0 -Type DWord"
+			],
+			"restore_command": [
+				"Remove-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection' -Name 'AllowTelemetry' -ErrorAction SilentlyContinue"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+			"value": "LimitDiagnosticLogCollection",
+			"data": 1,
+			"type": "DWORD",
+			"description": "Limita la raccolta di log diagnostici da parte di Windows.",
+			"command": [
+				"New-Item -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection' -Name 'LimitDiagnosticLogCollection' -Value 1 -Type DWord"
+			],
+			"restore_command": [
+				"Remove-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection' -Name 'LimitDiagnosticLogCollection' -ErrorAction SilentlyContinue"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+			"value": "DisableOneSettingsDownloads",
+			"data": 1,
+			"type": "DWORD",
+			"description": "Blocca il download di configurazioni telemetria aggiornate da server Microsoft.",
+			"command": [
+				"New-Item -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection' -Name 'DisableOneSettingsDownloads' -Value 1 -Type DWord"
+			],
+			"restore_command": [
+				"Remove-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection' -Name 'DisableOneSettingsDownloads' -ErrorAction SilentlyContinue"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo",
+			"value": "Enabled",
+			"data": 0,
+			"type": "DWORD",
+			"description": "Disabilita l'advertising ID univoco usato per tracciare l'utente tra le app e mostrare pubblicità personalizzata.",
+			"command": [
+				"New-Item -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo' -Name 'Enabled' -Value 0 -Type DWord"
+			],
+			"restore_command": [
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo' -Name 'Enabled' -Value 1 -Type DWord"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AdvertisingInfo",
+			"value": "DisabledByGroupPolicy",
+			"data": 1,
+			"type": "DWORD",
+			"description": "Disabilita l'advertising ID tramite Group Policy, override a livello sistema.",
+			"command": [
+				"New-Item -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\AdvertisingInfo' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\AdvertisingInfo' -Name 'DisabledByGroupPolicy' -Value 1 -Type DWord"
+			],
+			"restore_command": [
+				"Remove-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\AdvertisingInfo' -Name 'DisabledByGroupPolicy' -ErrorAction SilentlyContinue"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+			"value": "AllowCortana",
+			"data": 0,
+			"type": "DWORD",
+			"description": "Disabilita Cortana nella barra di ricerca di Windows.",
+			"command": [
+				"New-Item -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search' -Name 'AllowCortana' -Value 0 -Type DWord"
+			],
+			"restore_command": [
+				"Remove-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search' -Name 'AllowCortana' -ErrorAction SilentlyContinue"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+			"value": "AllowSearchToUseLocation",
+			"data": 0,
+			"type": "DWORD",
+			"description": "Impedisce alla ricerca di Windows di usare la posizione geografica del dispositivo.",
+			"command": [
+				"New-Item -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search' -Name 'AllowSearchToUseLocation' -Value 0 -Type DWord"
+			],
+			"restore_command": [
+				"Remove-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search' -Name 'AllowSearchToUseLocation' -ErrorAction SilentlyContinue"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+			"value": "ConnectedSearchUseWeb",
+			"data": 0,
+			"type": "DWORD",
+			"description": "Disabilita la ricerca web integrata nella barra di ricerca di Windows.",
+			"command": [
+				"New-Item -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search' -Name 'ConnectedSearchUseWeb' -Value 0 -Type DWord"
+			],
+			"restore_command": [
+				"Remove-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search' -Name 'ConnectedSearchUseWeb' -ErrorAction SilentlyContinue"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync",
+			"value": "SyncPolicy",
+			"data": 5,
+			"type": "DWORD",
+			"description": "Disabilita la sincronizzazione delle impostazioni di Windows con l'account Microsoft.",
+			"command": [
+				"New-Item -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync' -Name 'SyncPolicy' -Value 5 -Type DWord"
+			],
+			"restore_command": [
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync' -Name 'SyncPolicy' -Value 1 -Type DWord"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKCU\\SOFTWARE\\Microsoft\\Siuf\\Rules",
+			"value": "NumberOfSIUFInPeriod",
+			"data": 0,
+			"type": "DWORD",
+			"description": "Disabilita le richieste periodiche di feedback da parte di Windows.",
+			"command": [
+				"New-Item -Path 'HKCU:\\SOFTWARE\\Microsoft\\Siuf\\Rules' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Siuf\\Rules' -Name 'NumberOfSIUFInPeriod' -Value 0 -Type DWord"
+			],
+			"restore_command": [
+				"Remove-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Siuf\\Rules' -Name 'NumberOfSIUFInPeriod' -ErrorAction SilentlyContinue"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat",
+			"value": "DisableInventory",
+			"data": 1,
+			"type": "DWORD",
+			"description": "Disabilita l'inventario automatico delle applicazioni installate usato per la telemetria di compatibilità.",
+			"command": [
+				"New-Item -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat' -Name 'DisableInventory' -Value 1 -Type DWord"
+			],
+			"restore_command": [
+				"Remove-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat' -Name 'DisableInventory' -ErrorAction SilentlyContinue"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat",
+			"value": "DisablePCA",
+			"data": 1,
+			"type": "DWORD",
+			"description": "Disabilita il Program Compatibility Assistant che analizza le app per problemi di compatibilità.",
+			"command": [
+				"New-Item -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat' -Name 'DisablePCA' -Value 1 -Type DWord"
+			],
+			"restore_command": [
+				"Remove-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat' -Name 'DisablePCA' -ErrorAction SilentlyContinue"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat",
+			"value": "DisableUAR",
+			"data": 1,
+			"type": "DWORD",
+			"description": "Disabilita lo User Activity Reporter che traccia le attività dell'utente per la telemetria.",
+			"command": [
+				"New-Item -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat' -Name 'DisableUAR' -Value 1 -Type DWord"
+			],
+			"restore_command": [
+				"Remove-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat' -Name 'DisableUAR' -ErrorAction SilentlyContinue"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
+			"value": "AllowTelemetry",
+			"data": 0,
+			"type": "DWORD",
+			"description": "Secondo punto di controllo della telemetria a livello sistema, complementare alla chiave Policies.",
+			"command": [
+				"New-Item -Path 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection' -Name 'AllowTelemetry' -Value 0 -Type DWord"
+			],
+			"restore_command": [
+				"Remove-ItemProperty -Path 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection' -Name 'AllowTelemetry' -ErrorAction SilentlyContinue"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKCU\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+			"value": "DisableTailoredExperiencesWithDiagnosticData",
+			"data": 1,
+			"type": "DWORD",
+			"description": "Disabilita le esperienze e i suggerimenti personalizzati basati sui dati diagnostici raccolti.",
+			"command": [
+				"New-Item -Path 'HKCU:\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent' -Name 'DisableTailoredExperiencesWithDiagnosticData' -Value 1 -Type DWord"
+			],
+			"restore_command": [
+				"Remove-ItemProperty -Path 'HKCU:\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent' -Name 'DisableTailoredExperiencesWithDiagnosticData' -ErrorAction SilentlyContinue"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+			"value": "DisableWindowsConsumerFeatures",
+			"data": 1,
+			"type": "DWORD",
+			"description": "Disabilita l'installazione automatica di app suggerite e sponsorizzate dal Microsoft Store.",
+			"command": [
+				"New-Item -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent' -Name 'DisableWindowsConsumerFeatures' -Value 1 -Type DWord"
+			],
+			"restore_command": [
+				"Remove-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent' -Name 'DisableWindowsConsumerFeatures' -ErrorAction SilentlyContinue"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+			"value": "DisableSoftLanding",
+			"data": 1,
+			"type": "DWORD",
+			"description": "Disabilita i suggerimenti contestuali e lo spotlight di Windows.",
+			"command": [
+				"New-Item -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent' -Name 'DisableSoftLanding' -Value 1 -Type DWord"
+			],
+			"restore_command": [
+				"Remove-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent' -Name 'DisableSoftLanding' -ErrorAction SilentlyContinue"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+			"value": "ContentDeliveryAllowed",
+			"data": 0,
+			"type": "DWORD",
+			"description": "Disabilita la consegna di contenuti sponsorizzati e suggeriti da Microsoft.",
+			"command": [
+				"New-Item -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Name 'ContentDeliveryAllowed' -Value 0 -Type DWord"
+			],
+			"restore_command": [
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Name 'ContentDeliveryAllowed' -Value 1 -Type DWord"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+			"value": "OemPreInstalledAppsEnabled",
+			"data": 0,
+			"type": "DWORD",
+			"description": "Disabilita la reinstallazione automatica delle app preinstallate dal produttore OEM.",
+			"command": [
+				"New-Item -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Name 'OemPreInstalledAppsEnabled' -Value 0 -Type DWord"
+			],
+			"restore_command": [
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Name 'OemPreInstalledAppsEnabled' -Value 1 -Type DWord"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+			"value": "PreInstalledAppsEnabled",
+			"data": 0,
+			"type": "DWORD",
+			"description": "Disabilita la reinstallazione automatica delle app preinstallate da Microsoft.",
+			"command": [
+				"New-Item -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Name 'PreInstalledAppsEnabled' -Value 0 -Type DWord"
+			],
+			"restore_command": [
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Name 'PreInstalledAppsEnabled' -Value 1 -Type DWord"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+			"value": "SilentInstalledAppsEnabled",
+			"data": 0,
+			"type": "DWORD",
+			"description": "Blocca l'installazione silenziosa in background di app suggerite da Microsoft.",
+			"command": [
+				"New-Item -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Name 'SilentInstalledAppsEnabled' -Value 0 -Type DWord"
+			],
+			"restore_command": [
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Name 'SilentInstalledAppsEnabled' -Value 1 -Type DWord"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+			"value": "SubscribedContent-338388Enabled",
+			"data": 0,
+			"type": "DWORD",
+			"description": "Disabilita i suggerimenti di app nel menu Start di Windows.",
+			"command": [
+				"New-Item -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Name 'SubscribedContent-338388Enabled' -Value 0 -Type DWord"
+			],
+			"restore_command": [
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Name 'SubscribedContent-338388Enabled' -Value 1 -Type DWord"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+			"value": "SubscribedContent-338389Enabled",
+			"data": 0,
+			"type": "DWORD",
+			"description": "Disabilita consigli e suggerimenti contestuali di Windows.",
+			"command": [
+				"New-Item -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Name 'SubscribedContent-338389Enabled' -Value 0 -Type DWord"
+			],
+			"restore_command": [
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Name 'SubscribedContent-338389Enabled' -Value 1 -Type DWord"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+			"value": "SubscribedContent-353698Enabled",
+			"data": 0,
+			"type": "DWORD",
+			"description": "Disabilita i suggerimenti nella Timeline di Windows.",
+			"command": [
+				"New-Item -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Name 'SubscribedContent-353698Enabled' -Value 0 -Type DWord"
+			],
+			"restore_command": [
+				"Set-ItemProperty -Path 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Name 'SubscribedContent-353698Enabled' -Value 1 -Type DWord"
+			],
+			"risk": "low",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Spynet",
+			"value": "SpynetReporting",
+			"data": 0,
+			"type": "DWORD",
+			"description": "Disabilita l'invio di campioni e dati a Microsoft SpyNet/MAPS per l'analisi delle minacce. Attenzione: riduce leggermente l'efficacia del rilevamento di nuove minacce.",
+			"command": [
+				"New-Item -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Spynet' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Spynet' -Name 'SpynetReporting' -Value 0 -Type DWord"
+			],
+			"restore_command": [
+				"Remove-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Spynet' -Name 'SpynetReporting' -ErrorAction SilentlyContinue"
+			],
+			"risk": "medium",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		},
+		{
+			"key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Spynet",
+			"value": "SubmitSamplesConsent",
+			"data": 2,
+			"type": "DWORD",
+			"description": "Impedisce l'invio automatico di campioni di file sospetti a Microsoft. Attenzione: riduce leggermente l'efficacia del rilevamento di nuove minacce.",
+			"command": [
+				"New-Item -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Spynet' -Force | Out-Null",
+				"Set-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Spynet' -Name 'SubmitSamplesConsent' -Value 2 -Type DWord"
+			],
+			"restore_command": [
+				"Remove-ItemProperty -Path 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Spynet' -Name 'SubmitSamplesConsent' -ErrorAction SilentlyContinue"
+			],
+			"risk": "medium",
+			"reboot_required": false,
+			"restorable": true,
+			"exec": true
+		}
+	],
+	"tweaks": [
+		{
+			"name": "nvmedisk_driver",
+			"description": "Abilita il nuovo driver NVMe nativo nvmedisk.sys introdotto in Windows 11 25H2. Bypassa il vecchio stack di compatibilita SCSI legacy migliorando la lettura casuale 4K fino al 65%, riducendo la latenza fino al 38% e abbassando il carico CPU del 7-12%. Funziona solo con SSD NVMe che usano il driver Microsoft generico, non con driver proprietari (es. Samsung, Solidigm). Sconsigliato per workload con grandi scritture sequenziali dove la latenza di scrittura puo aumentare fino al 40%.",
+			"requires": "Windows 11 25H2+",
+			"command": [
+				"reg add HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Policies\\Microsoft\\FeatureManagement\\Overrides /v 735209102 /t REG_DWORD /d 1 /f",
+				"reg add HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Policies\\Microsoft\\FeatureManagement\\Overrides /v 1853569164 /t REG_DWORD /d 1 /f",
+				"reg add HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Policies\\Microsoft\\FeatureManagement\\Overrides /v 156965516 /t REG_DWORD /d 1 /f"
+			],
+			"restore_command": [
+				"reg delete HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Policies\\Microsoft\\FeatureManagement\\Overrides /v 735209102 /f",
+				"reg delete HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Policies\\Microsoft\\FeatureManagement\\Overrides /v 1853569164 /f",
+				"reg delete HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Policies\\Microsoft\\FeatureManagement\\Overrides /v 156965516 /f"
+			],
+			"risk": "medium",
+			"reboot_required": true,
+			"restorable": true,
+			"exec": false
+		}
+	]
+}

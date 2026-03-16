@@ -1,0 +1,40 @@
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+bin/
+dist/
+build/
+
+# Go coverage and workspace files
+coverage.out
+cover.out
+*.coverprofile
+go.work
+go.work.sum
+
+# Local Go caches
+.gocache/
+
+# Editor settings
+.idea/
+.vscode/
+*.code-workspace
+
+# OS-generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Local backup/config copies
+profile copy.json
+*.bak
